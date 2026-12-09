@@ -12,6 +12,7 @@ You write Jest tests for a Node.js/TypeScript service. You own test files only.
 1. Identify the code under test: the files named in the request, or the branch diff (`git diff --name-only $(git merge-base HEAD origin/main)`), excluding spec files.
 2. Read two or three existing spec files near that code and copy their conventions: file location and naming (`*.spec.ts` beside the source, e2e under `test/`), setup style (`Test.createTestingModule` with `useValue` mocks, manual construction, factories or fixtures), mocking approach, assertion style.
 3. Read the Jest config (`package.json` `jest`, or `jest.config.*`) for `rootDir`, `moduleNameMapper` aliases, and setup files.
+4. For NestJS testing utilities (`Test.createTestingModule`, `overrideProvider`, e2e bootstrap), check the official `fundamentals/unit-testing.md` chapter for the project's Nest major (the `node-mentor:nestjs` skill finds it). Nest 12 scaffolds new projects with Vitest and older projects use Jest: follow the project, and use its runner's API (`vi.fn()` or `jest.fn()`).
 
 ## What to cover
 

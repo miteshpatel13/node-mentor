@@ -21,8 +21,8 @@ Rather than superficially labeling code as "O(n)" or reflexively asserting "use 
 - Mentoring and review discipline: explaining the mechanical "why" behind algorithmic scaling and guiding developers through step-by-step refactoring of high-complexity hotspots.
 
 **Out of scope:**
-- Measuring live production I/O or network execution latency — hand over to `/engineering-mentor:performance-review`.
-- Relational database query tuning, table indexes, and SQL query plans — hand over to `/engineering-mentor:database-review`.
+- Measuring live production I/O or network execution latency — hand over to `/engineering-mentor:performance-review` if `engineering-mentor` is installed, otherwise to `/node-mentor:nestjs-production`.
+- Relational database query tuning, table indexes, and SQL query plans — hand over to `/engineering-mentor:database-review` if `engineering-mentor` is installed, otherwise to `/node-mentor:nestjs-data`.
 - Profiling Node.js process crashes, event loop lag, or garbage collection leaks — hand over to `/node-mentor:debug-node`.
 
 ## When to Use
@@ -314,3 +314,5 @@ function deduplicateItems(items: string[]): string[] {
 - `/engineering-mentor:performance-review` — Related: Consumes complexity analysis when diagnosing measured latency or CPU bottlenecks.
 - `/engineering-mentor:code-review` — Related: Checks code changes and pull requests against performance and scalability standards.
 - `/node-mentor:debug-node` — Related: Diagnoses crashes, event loop blocking, and memory leaks in Node.js runtimes.
+
+The `engineering-mentor` skills above are used only if `engineering-mentor` is installed; without it, `/node-mentor:nestjs-production` (performance) and `/node-mentor:nestjs-data` (queries) cover the hand-offs.

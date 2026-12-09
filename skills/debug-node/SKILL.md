@@ -32,7 +32,9 @@ Find the cause before changing code. Each fix gets a test that fails without it.
 | Jest hangs or "did not exit" | Open handles: DB connections, servers, timers, queues not closed | `jest --detectOpenHandles`; close the app/module in `afterAll`; use fake timers deliberately |
 | Works locally, fails in CI/prod | Env vars, Node version, timezone/locale, file-path case sensitivity, a race hidden by timing | Diff the environments; `TZ=UTC`; run tests with `--runInBand` to rule races in or out |
 
-For performance problems that need measurement and targets, hand over to `/engineering-mentor:performance-review`. For data-integrity bugs, check the fix with `/engineering-mentor:database-review`.
+For NestJS-specific errors, check the version-matched official docs before guessing: the `nestjs` skill finds the chapter (`faq/errors.md`, `fundamentals/circular-dependency.md`, `fundamentals/provider-scopes.md`); `nestjs-architecture` explains the DI rules behind them.
+
+For performance problems that need measurement and targets, use `/engineering-mentor:performance-review` if `engineering-mentor` is installed; otherwise follow `nestjs-production`'s Performance section (measure p95/p99, event-loop lag and heap before and after the fix). For data-integrity bugs, check the fix with `/engineering-mentor:database-review` if it is installed, otherwise against `nestjs-data`'s Common Mistakes and Testing sections.
 
 ## Output
 

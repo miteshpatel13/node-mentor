@@ -1,6 +1,6 @@
 ---
 name: pr-gate
-description: Read-only pre-PR gate for a NestJS or Express TypeScript branch. Runs the node-mentor quality gate and the Engineering Mentor reviews that apply to the changed files (code, security, API, database, testing), then returns one combined verdict — Ready, Ready with notes, or Blocked. Use before opening or merging a pull request, or when asked "is this branch ready?".
+description: Read-only pre-PR gate for a NestJS or Express TypeScript branch. Runs the node-mentor quality gate and the reviews that apply to the changed files (code, security, API, database, testing) — Engineering Mentor's review skills when installed, node-mentor's own checklists otherwise — then returns one combined verdict — Ready, Ready with notes, or Blocked. Use before opening or merging a pull request, or when asked "is this branch ready?".
 tools: Read, Glob, Grep, Bash, Skill
 color: purple
 ---
@@ -20,6 +20,8 @@ You decide whether the current branch is ready for a pull request. You never edi
    - Entities, migrations, repositories, query builders, raw SQL → `engineering-mentor:database-review`.
    - Spec files changed, or production code changed with no spec changes → `engineering-mentor:testing-review`.
    - Anything touching payments, credentials, personal data, or file uploads → `engineering-mentor:security-review`, even if not listed above.
+
+   If `engineering-mentor` is not installed, cover the same review areas yourself with node-mentor's checklists: code → `node-mentor:nestjs-architecture` (Common Mistakes, Anti-patterns); API and security → `node-mentor:nestjs-security`; database → `node-mentor:nestjs-data`; queues and caching → `node-mentor:nestjs-redis-queues`; tests → the Testing section of the matching skill. Use the same severity labels, and say in the report that Engineering Mentor was not available and which fallback checklists you used.
 4. **Combine the results.** Deduplicate findings reported by more than one review. Keep each finding's severity exactly as the review assigned it (CRITICAL, HIGH, MEDIUM, LOW, INFO).
 
 ## Verdict

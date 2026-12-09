@@ -1,0 +1,1038 @@
+{
+  "schemaVersion": 1,
+  "version": "v12",
+  "nestMajor": 12,
+  "repository": "https://github.com/nestjs/docs.nestjs.com",
+  "ref": "master",
+  "commit": "520d3b03a51e1eb6b98784aa39dff95a5711a157",
+  "commitDate": "2026-12-09T08:17:56+01:00",
+  "license": "MIT",
+  "contentRoot": "content",
+  "stats": {
+    "files": 193,
+    "bytes": 4456354,
+    "categories": {
+      "ai": 6,
+      "application": 11,
+      "cli": 5,
+      "data": 8,
+      "devtools": 2,
+      "discover": 1,
+      "faq": 13,
+      "fundamentals": 12,
+      "graphql": 18,
+      "http": 10,
+      "mcp": 5,
+      "microservices": 13,
+      "migrating": 7,
+      "observability": 10,
+      "openapi": 8,
+      "overview": 16,
+      "recipes": 13,
+      "reliability": 6,
+      "security": 7,
+      "tutorials": 16,
+      "websockets": 6
+    }
+  },
+  "upstreamLinks": {
+    "total": 2268,
+    "unresolved": []
+  },
+  "routes": {
+    "/": "introduction.md",
+    "/ai": "ai/overview.md",
+    "/ai/agents": "ai/agents.md",
+    "/ai/embeddings": "ai/embeddings.md",
+    "/ai/models": "ai/models.md",
+    "/ai/overview": "ai/overview.md",
+    "/ai/testing": "ai/testing.md",
+    "/ai/tools": "ai/tools.md",
+    "/application-context": "application-context.md",
+    "/application/configuration": "application/configuration.md",
+    "/application/events": "application/events.md",
+    "/application/file-storage": "application/file-storage.md",
+    "/application/http-client": "application/http-client.md",
+    "/application/i18n": "application/i18n.md",
+    "/application/logger": "application/logger.md",
+    "/application/mail": "application/mail.md",
+    "/application/queues": "application/queues.md",
+    "/application/serialization": "application/serialization.md",
+    "/application/task-scheduling": "application/task-scheduling.md",
+    "/application/validation": "application/validation.md",
+    "/cli/libraries": "cli/libraries.md",
+    "/cli/monorepo": "cli/workspaces.md",
+    "/cli/overview": "cli/overview.md",
+    "/cli/scripts": "cli/scripts.md",
+    "/cli/usages": "cli/usages.md",
+    "/cli/workspaces": "cli/workspaces.md",
+    "/components": "components.md",
+    "/consulting": "enterprise.md",
+    "/controllers": "controllers.md",
+    "/custom-decorators": "custom-decorators.md",
+    "/data/caching": "data/caching.md",
+    "/data/drizzle": "data/drizzle.md",
+    "/data/mikroorm": "data/mikroorm.md",
+    "/data/mongodb": "data/mongo.md",
+    "/data/overview": "data/overview.md",
+    "/data/prisma": "data/prisma.md",
+    "/data/sequelize": "data/sequelize.md",
+    "/data/typeorm": "data/typeorm.md",
+    "/deployment": "deployment.md",
+    "/devtools/ci-cd-integration": "devtools/ci-cd.md",
+    "/devtools/overview": "devtools/overview.md",
+    "/discover/companies": "discover/who-uses.md",
+    "/enterprise": "enterprise.md",
+    "/exception-filters": "exception-filters.md",
+    "/faq/batteries-included": "faq/batteries-included.md",
+    "/faq/cloudflare-workers": "faq/cloudflare-workers.md",
+    "/faq/common-errors": "faq/errors.md",
+    "/faq/global-prefix": "faq/global-prefix.md",
+    "/faq/http-adapter": "faq/http-adapter.md",
+    "/faq/hybrid-application": "faq/hybrid-application.md",
+    "/faq/keep-alive-connections": "faq/keep-alive-connections.md",
+    "/faq/multiple-servers": "faq/multiple-servers.md",
+    "/faq/nest-vs-fastify-express-hono": "faq/nest-vs-fastify-express-hono.md",
+    "/faq/raw-body": "faq/raw-body.md",
+    "/faq/request-lifecycle": "faq/request-lifecycle.md",
+    "/faq/serverless": "faq/serverless.md",
+    "/faq/versions": "faq/versions.md",
+    "/first-steps": "first-steps.md",
+    "/fundamentals/async-components": "fundamentals/async-components.md",
+    "/fundamentals/async-providers": "fundamentals/async-components.md",
+    "/fundamentals/circular-dependency": "fundamentals/circular-dependency.md",
+    "/fundamentals/custom-providers": "fundamentals/dependency-injection.md",
+    "/fundamentals/dependency-injection": "fundamentals/dependency-injection.md",
+    "/fundamentals/discovery-service": "fundamentals/discovery-service.md",
+    "/fundamentals/dynamic-modules": "fundamentals/dynamic-modules.md",
+    "/fundamentals/e2e-testing": "fundamentals/unit-testing.md",
+    "/fundamentals/execution-context": "fundamentals/execution-context.md",
+    "/fundamentals/injection-scopes": "fundamentals/provider-scopes.md",
+    "/fundamentals/lazy-loading-modules": "fundamentals/lazy-loading-modules.md",
+    "/fundamentals/lifecycle-events": "fundamentals/lifecycle-events.md",
+    "/fundamentals/module-ref": "fundamentals/module-reference.md",
+    "/fundamentals/platform-agnosticism": "fundamentals/platform-agnosticism.md",
+    "/fundamentals/testing": "fundamentals/unit-testing.md",
+    "/fundamentals/unit-testing": "fundamentals/unit-testing.md",
+    "/graphql/cli-plugin": "graphql/cli-plugin.md",
+    "/graphql/complexity": "graphql/complexity.md",
+    "/graphql/directives": "graphql/directives.md",
+    "/graphql/enums": "graphql/unions-and-enums.md",
+    "/graphql/extensions": "graphql/extensions.md",
+    "/graphql/federation": "graphql/federation.md",
+    "/graphql/field-middleware": "graphql/field-middleware.md",
+    "/graphql/generating-sdl": "graphql/schema-generator.md",
+    "/graphql/guards-interceptors": "graphql/guards-interceptors.md",
+    "/graphql/interfaces": "graphql/interfaces.md",
+    "/graphql/mapped-types": "graphql/mapped-types.md",
+    "/graphql/mutations": "graphql/mutations.md",
+    "/graphql/other-features": "graphql/guards-interceptors.md",
+    "/graphql/plugins": "graphql/plugins.md",
+    "/graphql/quick-start": "graphql/quick-start.md",
+    "/graphql/resolvers": "graphql/resolvers-map.md",
+    "/graphql/resolvers-map": "graphql/resolvers-map.md",
+    "/graphql/scalars": "graphql/scalars.md",
+    "/graphql/sharing-models": "graphql/sharing-models.md",
+    "/graphql/subscriptions": "graphql/subscriptions.md",
+    "/graphql/tooling": "graphql/guards-interceptors.md",
+    "/graphql/unions": "graphql/unions-and-enums.md",
+    "/graphql/unions-and-enums": "graphql/unions-and-enums.md",
+    "/guards": "guards.md",
+    "/http/compression": "http/compression.md",
+    "/http/cookies": "http/cookies.md",
+    "/http/file-upload": "http/file-upload.md",
+    "/http/mvc": "http/mvc.md",
+    "/http/performance": "http/performance.md",
+    "/http/server-sent-events": "http/server-sent-events.md",
+    "/http/session": "http/sessions.md",
+    "/http/streaming-responses": "http/streaming-responses.md",
+    "/http/versioning": "http/versioning.md",
+    "/http/webhooks": "http/webhooks.md",
+    "/interceptors": "interceptors.md",
+    "/mcp": "mcp/overview.md",
+    "/mcp/migration": "mcp/migration.md",
+    "/mcp/overview": "mcp/overview.md",
+    "/mcp/primitives": "mcp/primitives.md",
+    "/mcp/testing": "mcp/testing.md",
+    "/mcp/transports": "mcp/transports.md",
+    "/microservices/basics": "microservices/basics.md",
+    "/microservices/custom-transport": "microservices/custom-transport.md",
+    "/microservices/exception-filters": "microservices/exception-filters.md",
+    "/microservices/grpc": "microservices/grpc.md",
+    "/microservices/guards": "microservices/guards.md",
+    "/microservices/interceptors": "microservices/interceptors.md",
+    "/microservices/kafka": "microservices/kafka.md",
+    "/microservices/mqtt": "microservices/mqtt.md",
+    "/microservices/nats": "microservices/nats.md",
+    "/microservices/pipes": "microservices/pipes.md",
+    "/microservices/pre-request-hooks": "microservices/pre-request-hooks.md",
+    "/microservices/rabbitmq": "microservices/rabbitmq.md",
+    "/microservices/redis": "microservices/redis.md",
+    "/middleware": "middlewares.md",
+    "/migrating/aspnet-core": "migrating/aspnet-core.md",
+    "/migrating/django": "migrating/django.md",
+    "/migrating/express": "migrating/express.md",
+    "/migrating/fastapi": "migrating/fastapi.md",
+    "/migrating/fastify": "migrating/fastify.md",
+    "/migrating/laravel": "migrating/laravel.md",
+    "/migrating/spring-boot": "migrating/spring-boot.md",
+    "/migration-guide": "migration.md",
+    "/modules": "modules.md",
+    "/observability": "observability/overview.md",
+    "/observability/choosing-an-apm": "observability/choosing-an-apm.md",
+    "/observability/dashboard": "observability/dashboard.md",
+    "/observability/distributed-tracing": "observability/distributed-tracing.md",
+    "/observability/error-monitoring": "observability/error-monitoring.md",
+    "/observability/manual-instrumentation": "observability/manual-instrumentation.md",
+    "/observability/mcp-server": "observability/mcp-server.md",
+    "/observability/opentelemetry": "observability/opentelemetry.md",
+    "/observability/overview": "observability/overview.md",
+    "/observability/production-rules": "observability/production-rules.md",
+    "/observability/sdk": "observability/sdk.md",
+    "/openapi/cli-plugin": "openapi/cli-plugin.md",
+    "/openapi/decorators": "openapi/decorators.md",
+    "/openapi/introduction": "openapi/introduction.md",
+    "/openapi/mapped-types": "openapi/mapped-types.md",
+    "/openapi/operations": "openapi/operations.md",
+    "/openapi/other-features": "openapi/other-features.md",
+    "/openapi/security": "openapi/security.md",
+    "/openapi/types-and-parameters": "openapi/types-and-parameters.md",
+    "/pipes": "pipes.md",
+    "/providers": "components.md",
+    "/recipes/async-local-storage": "recipes/async-local-storage.md",
+    "/recipes/cqrs": "recipes/cqrs.md",
+    "/recipes/crud": "recipes/crud-generator.md",
+    "/recipes/crud-generator": "recipes/crud-generator.md",
+    "/recipes/crud-utilities": "recipes/crud-generator.md",
+    "/recipes/hot-reload": "recipes/hot-reload.md",
+    "/recipes/nest-commander": "recipes/nest-commander.md",
+    "/recipes/nextjs": "recipes/nextjs.md",
+    "/recipes/passport": "recipes/passport.md",
+    "/recipes/repl": "recipes/repl.md",
+    "/recipes/router-module": "recipes/router-module.md",
+    "/recipes/sentry": "observability/error-monitoring.md",
+    "/recipes/serve-static": "recipes/serve-static.md",
+    "/recipes/socket-activation": "recipes/socket-activation.md",
+    "/recipes/supabase": "recipes/supabase.md",
+    "/recipes/swagger": "openapi/introduction.md",
+    "/recipes/swc": "recipes/swc.md",
+    "/reliability/idempotency": "reliability/idempotency.md",
+    "/reliability/locks": "reliability/locks.md",
+    "/reliability/outbox": "reliability/outbox.md",
+    "/reliability/resilience": "reliability/resilience.md",
+    "/reliability/terminus": "reliability/terminus.md",
+    "/reliability/workflows": "reliability/workflows.md",
+    "/security/authentication": "security/authentication.md",
+    "/security/authorization": "security/authorization.md",
+    "/security/cors": "security/cors.md",
+    "/security/csrf": "security/csrf.md",
+    "/security/encryption-and-hashing": "security/encryption-hashing.md",
+    "/security/helmet": "security/helmet.md",
+    "/security/rate-limiting": "security/rate-limiting.md",
+    "/standalone-applications": "application-context.md",
+    "/support": "support.md",
+    "/tutorials": "tutorials/overview.md",
+    "/tutorials/ai-chat-backend": "tutorials/ai-chat-backend.md",
+    "/tutorials/background-jobs": "tutorials/background-jobs.md",
+    "/tutorials/booking-system": "tutorials/booking-system.md",
+    "/tutorials/ecommerce-backend": "tutorials/ecommerce-backend.md",
+    "/tutorials/file-uploads": "tutorials/file-uploads.md",
+    "/tutorials/google-login": "tutorials/google-login.md",
+    "/tutorials/graphql-api": "tutorials/graphql-api.md",
+    "/tutorials/mcp-server": "tutorials/mcp-server.md",
+    "/tutorials/microservices-rabbitmq": "tutorials/microservices-rabbitmq.md",
+    "/tutorials/mongodb-crud-api": "tutorials/mongodb-crud-api.md",
+    "/tutorials/multi-tenant-saas": "tutorials/multi-tenant-saas.md",
+    "/tutorials/overview": "tutorials/overview.md",
+    "/tutorials/payments-webhooks": "tutorials/payments-webhooks.md",
+    "/tutorials/project-management-api": "tutorials/project-management-api.md",
+    "/tutorials/realtime-chat": "tutorials/realtime-chat.md",
+    "/tutorials/rest-api-jwt-authentication": "tutorials/rest-api-jwt-authentication.md",
+    "/websockets/adapter": "websockets/adapter.md",
+    "/websockets/exception-filters": "websockets/exception-filters.md",
+    "/websockets/gateways": "websockets/gateways.md",
+    "/websockets/guards": "websockets/guards.md",
+    "/websockets/interceptors": "websockets/interceptors.md",
+    "/websockets/pipes": "websockets/pipes.md"
+  },
+  "excluded": [
+    {
+      "path": "discover/who-uses.json",
+      "reason": "non-Markdown asset (site data, not documentation)"
+    }
+  ],
+  "files": {
+    "ai/agents.md": {
+      "sha256": "bb2e7e7597f5d226277e1746fcb2c6114c6ded387dbbfc27e298ed95e2c01dc0",
+      "bytes": 18239
+    },
+    "ai/embeddings.md": {
+      "sha256": "2bd26fc85f4a9850ca8f69c7b0a6687598825a6fb8cc8c5a2a6c0f2811885fe9",
+      "bytes": 13787
+    },
+    "ai/models.md": {
+      "sha256": "fa86ad0c1920dc2e3ea0fd209eab82d1fb09b0ff5c69777a0d6735c0c663c275",
+      "bytes": 15197
+    },
+    "ai/overview.md": {
+      "sha256": "f2fe3788a202678257d9caeab413bad0f8ea56bab7087bddf8d47e70607d06ca",
+      "bytes": 17230
+    },
+    "ai/testing.md": {
+      "sha256": "7a6337561aba08989c024ea240be1ecd1b3cf43aa31072a5814e8913aee8aa0b",
+      "bytes": 22887
+    },
+    "ai/tools.md": {
+      "sha256": "bb7602669a48f8a88b85fdeb19910ce044d67e542d4bc79443e052d0fd906241",
+      "bytes": 19665
+    },
+    "application-context.md": {
+      "sha256": "4b8994283546b3eab42da560848857056bf5c48da8c1051bf078e0c66c569c3d",
+      "bytes": 4217
+    },
+    "application/configuration.md": {
+      "sha256": "11cc2be7c008ad3fee6e138166a6d4226175709018c94e2c90270fbe92f0248e",
+      "bytes": 31547
+    },
+    "application/events.md": {
+      "sha256": "9db1a87b84e4e60e2d816a708708c239414b70b6af291869ee26b45ca9ec3308",
+      "bytes": 9905
+    },
+    "application/file-storage.md": {
+      "sha256": "ec78c9ab80e8d0ad7b36a16741c536b3d62cfef7ffa9f533a0c0272ec6948ebc",
+      "bytes": 49640
+    },
+    "application/http-client.md": {
+      "sha256": "380801eb77320c29cb63e62aac7b1aa87c4fdd0f792b200ab58254bb29f7d669",
+      "bytes": 34815
+    },
+    "application/i18n.md": {
+      "sha256": "1103c68091fb5b4904e77f17f9e524565b52dfcaad930847d31962d4161eb679",
+      "bytes": 62390
+    },
+    "application/logger.md": {
+      "sha256": "66169418d300dfc9c9452b03986faa64bcaabc4727bd18b1f6618847da634b69",
+      "bytes": 40710
+    },
+    "application/mail.md": {
+      "sha256": "f2d4651b11f0c7fddb82047f41f0fc8ebc2ea3cc329c30ba40788b5d495345e4",
+      "bytes": 76999
+    },
+    "application/queues.md": {
+      "sha256": "c66976266e91ddb4670ffd607bbde04239184d66f25d8adcf2e63c59a1cf2103",
+      "bytes": 46830
+    },
+    "application/serialization.md": {
+      "sha256": "0d14f37e30bb56dcebf1191c0fd715a8728a1bf7c5d5864458146dce601ed251",
+      "bytes": 12858
+    },
+    "application/task-scheduling.md": {
+      "sha256": "9cd2a9db5e398a0f04bc898a095625896ef743efa0b9ef0a0910cd30af28799d",
+      "bytes": 19304
+    },
+    "application/validation.md": {
+      "sha256": "b4b7a41bebb3f5408a12b40867cee75990b8d85639149d78dafe3605efc32ee0",
+      "bytes": 29310
+    },
+    "cli/libraries.md": {
+      "sha256": "8a6d7ea27db5c6b5e02052119d0047aa4b00a2e16e6e88da654d86749e4ec620",
+      "bytes": 7588
+    },
+    "cli/overview.md": {
+      "sha256": "03d8814be4d2e99334981cd70d509cc201d9aa988c9f462a6aa2e88df25b906f",
+      "bytes": 8843
+    },
+    "cli/scripts.md": {
+      "sha256": "87bc387d74a15f566cb4dd90a34e8f3d5aba68a23076f26131f59b3ec1fef153",
+      "bytes": 5746
+    },
+    "cli/usages.md": {
+      "sha256": "5adaa7c84f8877db82dd0ae11ec8a5971ec8072344061a7b0155e405eb9ffadc",
+      "bytes": 34232
+    },
+    "cli/workspaces.md": {
+      "sha256": "ff6d3431268b66aa9a3502ec2894b33939ae9f4bfae3243377cbbfc849243ece",
+      "bytes": 21181
+    },
+    "components.md": {
+      "sha256": "2a31bb5437262a93ef84dc5ebc45317baf5f1c2058f9c54d1e6bebca4fe9452d",
+      "bytes": 10158
+    },
+    "controllers.md": {
+      "sha256": "36a36f523e2a26dad3a5597523dc416e55edaa98a0175e2330f887e81432049d",
+      "bytes": 32441
+    },
+    "custom-decorators.md": {
+      "sha256": "5b1b6b5aa8f0aef702cb60e46a398b86145e2f442ea1f6cce8f479e2b6d4c672",
+      "bytes": 8094
+    },
+    "data/caching.md": {
+      "sha256": "da5cbb2979ae2a458a2529b5d03be8c399edef23dab576f9048019dcb4d86f50",
+      "bytes": 13107
+    },
+    "data/drizzle.md": {
+      "sha256": "ef2438b86fd5e448d0222db28ed74d521ad022c79a60f1a5252891b90cc6c066",
+      "bytes": 22230
+    },
+    "data/mikroorm.md": {
+      "sha256": "b6a3e237e243644394a755db22f4163e9bc538ae9e90b39c4f494da68b17f74f",
+      "bytes": 30087
+    },
+    "data/mongo.md": {
+      "sha256": "ca1687ee5f198094898a852609a054556f3e7a8046102569ed16b71d8c4a9781",
+      "bytes": 27297
+    },
+    "data/overview.md": {
+      "sha256": "5a1a278c4dbc06cd0989b08e7cced2e311c67a70ceddc39feb52007030c2d969",
+      "bytes": 2112
+    },
+    "data/prisma.md": {
+      "sha256": "63a83c0654d1d1be89cf2f48a497afb7df884499877d2913f15d3ed17cb7c1af",
+      "bytes": 24878
+    },
+    "data/sequelize.md": {
+      "sha256": "f5791280e603556807b5ee2140c79066afd412bcfd4c01eb78cf6470e84b2924",
+      "bytes": 19303
+    },
+    "data/typeorm.md": {
+      "sha256": "25e7b625ed0122f9165dd2648a81349504bc8ffa14288e44150879d0f791d6a7",
+      "bytes": 25108
+    },
+    "deployment.md": {
+      "sha256": "6bbb73844f177b7bae8e64a9f547623249810231ec7209dc95b47bcf197a4043",
+      "bytes": 20029
+    },
+    "devtools/ci-cd.md": {
+      "sha256": "9cc16004786a5e2c74d22ec621af069b827090e4bd9c7a6132fa296e3a9507e8",
+      "bytes": 12607
+    },
+    "devtools/overview.md": {
+      "sha256": "2cf0264fe89a50e7f834a392cab57f3e6bc5f95cd79a6ce0e02c732472ace02a",
+      "bytes": 11788
+    },
+    "discover/who-uses.md": {
+      "sha256": "3d44602fe3a0303d013bf721f42423f171398adea809ee59da5d76ec20fc2316",
+      "bytes": 382
+    },
+    "enterprise.md": {
+      "sha256": "faf5446fc304501ce8ec16f2dada557889f1179ca627c2de2b0fba23fd58b2bd",
+      "bytes": 2305
+    },
+    "exception-filters.md": {
+      "sha256": "1255a106b479e240c76baa78da3306d4d7abf9394728a548ffd508820a273374",
+      "bytes": 23547
+    },
+    "faq/batteries-included.md": {
+      "sha256": "68252fae008c6ac64f4ca34e233363dfee76306005e5862871e340ffc2b22eb7",
+      "bytes": 10551
+    },
+    "faq/cloudflare-workers.md": {
+      "sha256": "9d7684f63572e523c214f44103ec4fb919aeb3dbe3a6b9b805c811661b96227e",
+      "bytes": 3995
+    },
+    "faq/errors.md": {
+      "sha256": "3fda391ccdef378ac9a13890f5ed205491e8df4802ccd52bb886643b9f863271",
+      "bytes": 8173
+    },
+    "faq/global-prefix.md": {
+      "sha256": "d5b626eedfadaf35fe843d5e0e7fb28f25bf1f934ba7b01b74d744cb61616d75",
+      "bytes": 1884
+    },
+    "faq/http-adapter.md": {
+      "sha256": "ec6e9bd5be4e1696437546c0263fd712a398d1db556323f05b23891c16c665f2",
+      "bytes": 2435
+    },
+    "faq/hybrid-application.md": {
+      "sha256": "c5a95677054a214e76f8a969065bcbff1fce211046a22838e7ac47ca4221605a",
+      "bytes": 4600
+    },
+    "faq/keep-alive-connections.md": {
+      "sha256": "892b9d38d014542fa828390b2925a8dd4ad9ee58e0cda4c63eb229c429271b88",
+      "bytes": 1395
+    },
+    "faq/multiple-servers.md": {
+      "sha256": "a717c459ccd0703db452a1b4b85ab432648a06e7bb57bf5cec414250e8d80b83",
+      "bytes": 2589
+    },
+    "faq/nest-vs-fastify-express-hono.md": {
+      "sha256": "33a9c3002cc6e283f4f650eff620625e3a290b9a2dc957f7d6e2cff15b4766f2",
+      "bytes": 7548
+    },
+    "faq/raw-body.md": {
+      "sha256": "6d052ec0569dfb41b2069f44634cdbec12ec8084193273db3afa5cbad34fef78",
+      "bytes": 4177
+    },
+    "faq/request-lifecycle.md": {
+      "sha256": "3081eda16bfe5d9bfc29f8fad2a652a14c0bd424d52fdc934642185e8d35b3c4",
+      "bytes": 5490
+    },
+    "faq/serverless.md": {
+      "sha256": "b9f32a3311976d6dcd50dfe30cbdf86fda3e83e89f7d636de8fc3584164cbedd",
+      "bytes": 16189
+    },
+    "faq/versions.md": {
+      "sha256": "f6f06bdf795fe8ceab04637de69eeebc699af0f125ef13a7e911cd8701fc6f98",
+      "bytes": 4087
+    },
+    "first-steps.md": {
+      "sha256": "fc09e675b1551141f27be0bc5c639fe6faf2f6b4a634c11308d8d4ad07edae9f",
+      "bytes": 15300
+    },
+    "fundamentals/async-components.md": {
+      "sha256": "7c9c90bb2a80c0d6c557893123b36a4a3007cd2742cc4a1f0ceb35568808d0ed",
+      "bytes": 1030
+    },
+    "fundamentals/circular-dependency.md": {
+      "sha256": "40adddb1818e99c281d2dd17fd4612888e1c07d643e60442f683133adb1b92c0",
+      "bytes": 4410
+    },
+    "fundamentals/dependency-injection.md": {
+      "sha256": "fb93ece593791820cbb03422051c22594408ae82987bcef3d57321ad08889f8a",
+      "bytes": 18106
+    },
+    "fundamentals/discovery-service.md": {
+      "sha256": "edcd1b4e79977b0ef45590fcb70714f4089302daa62ad4b433a21968559e4ab2",
+      "bytes": 4535
+    },
+    "fundamentals/dynamic-modules.md": {
+      "sha256": "a49492d1f770c0fdd17490e69fc1a44e8720495c018f832210eaec161d5ce0b9",
+      "bytes": 25930
+    },
+    "fundamentals/execution-context.md": {
+      "sha256": "0910e89062353a27627a1ae9780b27cd2faaf33e82d9690209543974fef801ec",
+      "bytes": 14037
+    },
+    "fundamentals/lazy-loading-modules.md": {
+      "sha256": "943219089865d23adcc0ccaacdca5366c24c9f026cb2a3392666f281db67eefc",
+      "bytes": 6494
+    },
+    "fundamentals/lifecycle-events.md": {
+      "sha256": "8b042c6a5dbea735baaa08a04f9dd838082aba57ae355a41154b9fa178a244e6",
+      "bytes": 9613
+    },
+    "fundamentals/module-reference.md": {
+      "sha256": "98fae74c5faa39925c8c22e16cded31f12af386947a5949ff46f11a2704c2c3b",
+      "bytes": 8228
+    },
+    "fundamentals/platform-agnosticism.md": {
+      "sha256": "adc375df888e206b5ff4b017bc2f2d423e1815dfd3b8d16ded2daa5ca0ac6355",
+      "bytes": 1298
+    },
+    "fundamentals/provider-scopes.md": {
+      "sha256": "7155915c9007bab1331ccbe44c9d27819c618096e71a97348bbc4a7ded919055",
+      "bytes": 14246
+    },
+    "fundamentals/unit-testing.md": {
+      "sha256": "65c8bacb72164886465ce6fa59b50307bc7dc063a578e5fc0e7c949d84302b14",
+      "bytes": 24038
+    },
+    "graphql/cli-plugin.md": {
+      "sha256": "9514faf58c54a46cf4668b4a42ab7e940704bd2ebc96c202aa3881a3ca8861ea",
+      "bytes": 7792
+    },
+    "graphql/complexity.md": {
+      "sha256": "7d7f3bb25e75ee127a8a5233b989cceafc4d9c24cbb3e05513d3b511d5fee416",
+      "bytes": 3771
+    },
+    "graphql/directives.md": {
+      "sha256": "bf7653631ef51816e4a9c4b1814d0f1394e9e13a5811bd17f597b55f23c22a6e",
+      "bytes": 4032
+    },
+    "graphql/extensions.md": {
+      "sha256": "1dbff05efd96450da42b40488b15301db7e30bdd0cff41e1f8807989600aff74",
+      "bytes": 2429
+    },
+    "graphql/federation.md": {
+      "sha256": "cb0d6e1cd482b816408f0e93c20cde4f249cbc80049b4e5fe690e5a8b83db9e1",
+      "bytes": 27274
+    },
+    "graphql/field-middleware.md": {
+      "sha256": "c99c17e73716527fecb63faa78886cf3109c05602e938f2cd287350198c035c1",
+      "bytes": 5673
+    },
+    "graphql/guards-interceptors.md": {
+      "sha256": "92e4c48240531013fb7bf5edffc41d2c1f19b74ee759dd46f7d8b4be3f6ed7d7",
+      "bytes": 6494
+    },
+    "graphql/interfaces.md": {
+      "sha256": "20e2077e71e5784fa3242100b9f6e590af6a32e5fb9a72bb3ea9c4cd276d54d3",
+      "bytes": 3735
+    },
+    "graphql/mapped-types.md": {
+      "sha256": "c2527c5bc9b32d6254a4cd8a7e3b9c18e5d71c71d7a33f5343c0b1fca799f2ba",
+      "bytes": 6416
+    },
+    "graphql/mutations.md": {
+      "sha256": "714d36db0e165973b5cf4dffbe43b3b31802323bdf3988bb773b758159cb00e5",
+      "bytes": 4229
+    },
+    "graphql/plugins.md": {
+      "sha256": "62652d7f13865406c78fc3d79e5105db96070c5da3d8334865800ad6a55fa28d",
+      "bytes": 2823
+    },
+    "graphql/quick-start.md": {
+      "sha256": "0ae6f28092b60d535b2b26ed0c8ef23f4eec827942c45ee5fa6f4c5ae65d15fd",
+      "bytes": 21673
+    },
+    "graphql/resolvers-map.md": {
+      "sha256": "e9faa5ee4c489317e1938765dd488cb0d26334ab428d1b19ca601e73724dbe41",
+      "bytes": 27321
+    },
+    "graphql/scalars.md": {
+      "sha256": "a0866c6e9413fc03f0f6b5cf7b2c7d81b00c06cd63c8c84ac0b2b3d42607279c",
+      "bytes": 8498
+    },
+    "graphql/schema-generator.md": {
+      "sha256": "a61f1a5c8da9ff3dc5509313ec92ee160862ec4eefa651ebdc9c78a1a3971ff5",
+      "bytes": 3298
+    },
+    "graphql/sharing-models.md": {
+      "sha256": "3ce36a1c95ace2815563afdc0323d59e19dd03cf94d6029826fb9a79b4555fa3",
+      "bytes": 1368
+    },
+    "graphql/subscriptions.md": {
+      "sha256": "2200e17fb066c282de043d3d3e082baf9efc9868575e6fa402d082f3beb8946a",
+      "bytes": 21526
+    },
+    "graphql/unions-and-enums.md": {
+      "sha256": "1707f6e2a88b2ea9b847601afdc6f9afa0f4b3fd1bb0deff06f1640a21214e48",
+      "bytes": 6709
+    },
+    "guards.md": {
+      "sha256": "af63ac086fc46aa097b4ca0cc4358edfacb5e450917b51ae858f83548d415a91",
+      "bytes": 13179
+    },
+    "http/compression.md": {
+      "sha256": "cbf6418202d4ae0d02956937478c44da673a56057d343f2f3fc595e898961c80",
+      "bytes": 2951
+    },
+    "http/cookies.md": {
+      "sha256": "b796aa9788fd74818d187be90e9e60dc7d056048ee8ee7762acbb0bdfac347b8",
+      "bytes": 19828
+    },
+    "http/file-upload.md": {
+      "sha256": "ac251e1132588f0724f589e1fd1ae31d8e24e4162ec6559330b5bb645dd8e8a9",
+      "bytes": 37314
+    },
+    "http/mvc.md": {
+      "sha256": "dbc8bb60b2c354e3bc3ac83a5129c78314446b77fe11a7e8864c156e89a8f304",
+      "bytes": 9596
+    },
+    "http/performance.md": {
+      "sha256": "c4cfbbae2282a302b61a39952416f21ade3789b7aad0fa7f18282cf37124cdcb",
+      "bytes": 18615
+    },
+    "http/server-sent-events.md": {
+      "sha256": "56c6c1732d63f31012bb65819966d4e092c1ec6e853b416aed33277c31289087",
+      "bytes": 9778
+    },
+    "http/sessions.md": {
+      "sha256": "b0cf930f745a3ec430a205277ad3245aac598533fea978ad45b53f70ba05745d",
+      "bytes": 5282
+    },
+    "http/streaming-responses.md": {
+      "sha256": "cef24bdba6dcce19a11463fa3291a42607d23376b9fe7a6bcb3ff0ac16fd03ba",
+      "bytes": 11518
+    },
+    "http/versioning.md": {
+      "sha256": "3d697df3208245cd0596c8615b25030187cda45ad2facde7bfc057bf423782b9",
+      "bytes": 12776
+    },
+    "http/webhooks.md": {
+      "sha256": "4a593c6eea83221ffc728ccccf8e1a95a80d646463e747cb01ab1890d5f0c009",
+      "bytes": 124747
+    },
+    "interceptors.md": {
+      "sha256": "3aa8ab8581360df56aaeaf43bfdb43c758eecc6b2677f16da42cbb88c6515e35",
+      "bytes": 15954
+    },
+    "introduction.md": {
+      "sha256": "275eb3f49f4772a460b125e15f45db8c95e577b3f2fd4a075b8456e431e8512b",
+      "bytes": 4807
+    },
+    "mcp/migration.md": {
+      "sha256": "dd7b7194d2f1cc487ed84fd8618914baa9950ee56a0c2732925a2e7dc4836e75",
+      "bytes": 8087
+    },
+    "mcp/overview.md": {
+      "sha256": "855b3b6d0aec8c26f4eca08754fc11645e87b5bd67a8cb3c079a2aafb218b78d",
+      "bytes": 8563
+    },
+    "mcp/primitives.md": {
+      "sha256": "f217b1d6601d8e6aa9c19aa4cf395413f5461f365e263aed303a907d67360d6c",
+      "bytes": 24689
+    },
+    "mcp/testing.md": {
+      "sha256": "9d3ef309915749c6df391a8b8374d01880cbf58e792200f4dd8fc93f11130ecb",
+      "bytes": 12333
+    },
+    "mcp/transports.md": {
+      "sha256": "cb8ac48129ace5120438ba67025481e709a86a112c699b679bdc6beb034ab7d1",
+      "bytes": 8356
+    },
+    "microservices/basics.md": {
+      "sha256": "e954f7a1cde1a4eb6d83bfbcfdf7f9153f884db1a7f5913b87b2fb31bf7c7044",
+      "bytes": 36893
+    },
+    "microservices/custom-transport.md": {
+      "sha256": "4d0b0fee9ef7b21b1524e75cb0150d2822a744da6ab10a4dfeb1637ff5e69461",
+      "bytes": 13644
+    },
+    "microservices/exception-filters.md": {
+      "sha256": "daa43a42f1540a33e6126bd42ab6da2da46828da17a5bb24dc88e997d593c4cf",
+      "bytes": 3765
+    },
+    "microservices/grpc.md": {
+      "sha256": "39ab5980ef4f624df5736647ab67a6b84d9acba883fab6a1c024440802981b2c",
+      "bytes": 28676
+    },
+    "microservices/guards.md": {
+      "sha256": "44df8530d66768356af902dab8bb5ee5e70d2f3b44006459cac4da41d0155085",
+      "bytes": 1182
+    },
+    "microservices/interceptors.md": {
+      "sha256": "4a5273ba0def92e108815faa6175149bae055689281d9db91d08dca636ac7a7d",
+      "bytes": 976
+    },
+    "microservices/kafka.md": {
+      "sha256": "56b093dbc5ef8d8f21c82cfa2a3d24cf1ad46e36864eecba0e185c24cbacf088",
+      "bytes": 31343
+    },
+    "microservices/mqtt.md": {
+      "sha256": "92f5dbcd92507d30897ac6836fbd1d2f7b789eed3fac873b7b0e38434d39b5c0",
+      "bytes": 11394
+    },
+    "microservices/nats.md": {
+      "sha256": "9b1c00ec83a1a0c1e81959756f9dfef565324169a4a8be273a42960170c637e3",
+      "bytes": 11797
+    },
+    "microservices/pipes.md": {
+      "sha256": "5c8a8670b14c7cb663ac7c3607aedb9aeee1e87b6a078e38477f031b30623a66",
+      "bytes": 2413
+    },
+    "microservices/pre-request-hooks.md": {
+      "sha256": "61bbb734b1b8c4c175fe9b180f6e5dce6b4e51a9422abb2c4d20358bbc314da1",
+      "bytes": 6455
+    },
+    "microservices/rabbitmq.md": {
+      "sha256": "b5a07d5d8ae8c003bd2c24324c2dc8b5d4ddf24a306fa07ef645328d0ac53ba3",
+      "bytes": 19384
+    },
+    "microservices/redis.md": {
+      "sha256": "e5730d77ca321f9e0ffef059d14289e785afe8953ad9e4cc4685d2b1a4a7e1df",
+      "bytes": 8916
+    },
+    "middlewares.md": {
+      "sha256": "ffa619984db217cf65890a34e49152cf2e593ad608f5bb07a5410d907fe52039",
+      "bytes": 14181
+    },
+    "migrating/aspnet-core.md": {
+      "sha256": "faf627e17975b268e8a70fdcc963f2539982ac53c5dfd84b7d790b4406d7edf0",
+      "bytes": 38740
+    },
+    "migrating/django.md": {
+      "sha256": "a6731b3ddf527e97552ac8ddda135c87cb651d04ca8c7b0ba88ff46a44ef1f58",
+      "bytes": 34842
+    },
+    "migrating/express.md": {
+      "sha256": "8be60935e18d7a7678d69e93484e7105ddc37c9c5ef2fb2015a0202ed2058df4",
+      "bytes": 21064
+    },
+    "migrating/fastapi.md": {
+      "sha256": "9a4fab6b4a2722119a0a24ebf6fe906f97dccb141f31e70166ac8e051cb7c90b",
+      "bytes": 27501
+    },
+    "migrating/fastify.md": {
+      "sha256": "7455dd58410655a2bb5db1d8e0873b2d01a10d63d6ed17343b6407c08d5c198e",
+      "bytes": 15201
+    },
+    "migrating/laravel.md": {
+      "sha256": "7d0efc53a5486838c0c84fa285ab81d6384463a1f004a6841229e6757b171b36",
+      "bytes": 36800
+    },
+    "migrating/spring-boot.md": {
+      "sha256": "84f00cb7e93db244fff2643de314efcb1b52f2ffa22019fe1e7105ada92420b9",
+      "bytes": 36024
+    },
+    "migration.md": {
+      "sha256": "8fc7d0f75d57fe13bb5c813ee5b6396002351207b3a56586409a1f14149b91b2",
+      "bytes": 27021
+    },
+    "modules.md": {
+      "sha256": "c0c8d5a9e9cd0979048ed3f44da77df463529cf8587f33f62aab801c16df4dff",
+      "bytes": 15052
+    },
+    "observability/choosing-an-apm.md": {
+      "sha256": "203720ccfbb088f3e38b4705d5aee343c4c9531ab7077c5d4508c34b6437b32a",
+      "bytes": 21402
+    },
+    "observability/dashboard.md": {
+      "sha256": "4fdc5c7cc350fae30340c5e9a425ae5f59d0ba4f1a2bac80ea39430cfc1d1de1",
+      "bytes": 24091
+    },
+    "observability/distributed-tracing.md": {
+      "sha256": "364a8cf5399425b7e9e987e9e9076fcdb3a3e4c86f751fc0a19947e4316cae50",
+      "bytes": 14857
+    },
+    "observability/error-monitoring.md": {
+      "sha256": "61e3343b758897d4e975f2e7e77a9e9071743d3ace1d9090173095ae275bc441",
+      "bytes": 9238
+    },
+    "observability/manual-instrumentation.md": {
+      "sha256": "59f60bcae56368cd619716230287fc0597b16b83150f1b66d64174026de517a1",
+      "bytes": 11729
+    },
+    "observability/mcp-server.md": {
+      "sha256": "d84de9acdc88e74a12ee5c7ad8816ea23b71199d964ccd642cc33477899a751c",
+      "bytes": 17558
+    },
+    "observability/opentelemetry.md": {
+      "sha256": "c2603132f50aac62eb2de38fd1c50a8cac1ca082e083a466aea11369abd48772",
+      "bytes": 19801
+    },
+    "observability/overview.md": {
+      "sha256": "1159f18036e16efdf8fcdd6d9fa30733347011fbd36cd15e2847621b574ebea1",
+      "bytes": 16540
+    },
+    "observability/production-rules.md": {
+      "sha256": "9e0edd4ff7990af29803c715ac1506397d007a0ba96b0a6cabfe6dd73e211803",
+      "bytes": 8743
+    },
+    "observability/sdk.md": {
+      "sha256": "3ea3d7cb8eee715f0522e4cafa25f4d17cd027c5db1ccc1dec4e6c00ec23e7e0",
+      "bytes": 51172
+    },
+    "openapi/cli-plugin.md": {
+      "sha256": "bb1deb300eed50e52c078d9ecd2dc906edd83b48e031f74a79bcc8007d8bbc9a",
+      "bytes": 13760
+    },
+    "openapi/decorators.md": {
+      "sha256": "db3c6fe7a1cd7a54343090169368ecdb7b13d82b8e58923f3cf7cd9227768819",
+      "bytes": 2042
+    },
+    "openapi/introduction.md": {
+      "sha256": "87792612ecd23b866b95838d4a5fd7c4ef51298a854089a502106cd4c3f95c1d",
+      "bytes": 18389
+    },
+    "openapi/mapped-types.md": {
+      "sha256": "ce634813d7efda97f79f8044765a389e355496114ea4a8a9f18a81dbe5e259bd",
+      "bytes": 3817
+    },
+    "openapi/operations.md": {
+      "sha256": "064c595444f570b592f90b3c5c92c371b5fbaa9cbbcf5ab53561040a67989b9b",
+      "bytes": 10193
+    },
+    "openapi/other-features.md": {
+      "sha256": "9e4ee38b6741e1021686f78f548b083d2a2df91929ff5c7ed510ea46d12df403",
+      "bytes": 6388
+    },
+    "openapi/security.md": {
+      "sha256": "12f44d04f0d1f031953553c0a92036baa59eb667d666436d97a2430b02851b08",
+      "bytes": 2028
+    },
+    "openapi/types-and-parameters.md": {
+      "sha256": "ad725ca92c5c047123dbfe9a65429b8e74bc0315d290495bf0784c4005621019",
+      "bytes": 10476
+    },
+    "pipes.md": {
+      "sha256": "ccd7eb0f11c36d3723acd5d851bf95ebbeb96eb05d8aa9bb995b6201f531b815",
+      "bytes": 24559
+    },
+    "recipes/async-local-storage.md": {
+      "sha256": "da41e567d11d74be8425a31ba264dfc758f6bab4d7aa674e71b45f96b06ca816",
+      "bytes": 14194
+    },
+    "recipes/cqrs.md": {
+      "sha256": "dea84254583c9c040b0bb19394a00f82e51b6298d9d8d8137e10a243f40e9c9d",
+      "bytes": 33639
+    },
+    "recipes/crud-generator.md": {
+      "sha256": "7fd085e6a038ec4173acf8054204b5ead05b28a7b2f1648f4ee904767b769cc4",
+      "bytes": 5514
+    },
+    "recipes/hot-reload.md": {
+      "sha256": "916c1eb2bd58c52d619d213f2560a77e0a91442d0f7446280bbaf49c091f3ad0",
+      "bytes": 7449
+    },
+    "recipes/nest-commander.md": {
+      "sha256": "f76393cd6a63dad2331f663794fd6652dea0436fad004417bcbd6642176de0c2",
+      "bytes": 6302
+    },
+    "recipes/nextjs.md": {
+      "sha256": "01785821187111f9e4ab00b9aa325e6548f8ee293efc1b4a11f7ff591f6a842e",
+      "bytes": 20089
+    },
+    "recipes/passport.md": {
+      "sha256": "d9b25305aeee1971d58e5bbcedd2b7b9002b96e21fb93d5e04f0c1113ccfe9c7",
+      "bytes": 44187
+    },
+    "recipes/repl.md": {
+      "sha256": "efcaccad2edc7fe5cf935cbb4185ec31f24ce200e2babaebe067f80f76cc0ba5",
+      "bytes": 5479
+    },
+    "recipes/router-module.md": {
+      "sha256": "cbb2e81e50f356efc2f3fd10476b44c922eb87f399747b0018b9b1ed31764eda",
+      "bytes": 2450
+    },
+    "recipes/serve-static.md": {
+      "sha256": "087b778c42f7a408e8ca09d4881db5ba730ef1e1461bfe5cd230396d9fcc8452",
+      "bytes": 2265
+    },
+    "recipes/socket-activation.md": {
+      "sha256": "6ee37e0bd5343c7dee822dc202b60990cb4cfc77c749925f76df029363035e16",
+      "bytes": 6298
+    },
+    "recipes/supabase.md": {
+      "sha256": "419f8c94ac2248e17a517856830e0dd76b02edd64064359aeafe2f606c403275",
+      "bytes": 35324
+    },
+    "recipes/swc.md": {
+      "sha256": "32936849ed54f4ef6a1ea7d2786ead164dd724b2bdd1be49ec6e81d5590e2b53",
+      "bytes": 12102
+    },
+    "reliability/idempotency.md": {
+      "sha256": "26621bc752a7d77c9fcd51a8d89e4c504e08b9bc28ba976d6e296301978a8249",
+      "bytes": 84552
+    },
+    "reliability/locks.md": {
+      "sha256": "1bb91bc40dbf641ce87c346e96424f70b45e0794de1fc893835f2b6b6ab9b41f",
+      "bytes": 85649
+    },
+    "reliability/outbox.md": {
+      "sha256": "0537c6363907bd3392d528cb940096a86ec39932dd68bf943963a45ced305a1f",
+      "bytes": 91972
+    },
+    "reliability/resilience.md": {
+      "sha256": "b4b5896742a7be4bba82b55324e15c286070148a738a9b8908149c712254873c",
+      "bytes": 46532
+    },
+    "reliability/terminus.md": {
+      "sha256": "7288facd317f0a03a2c712b3337c7d675a051ddf5ffc4753fa09f3744cb07dd8",
+      "bytes": 40151
+    },
+    "reliability/workflows.md": {
+      "sha256": "c57265554b7465cd783f8f6f2faed5e8481c92ef47b39a7ee1b668364c813368",
+      "bytes": 143226
+    },
+    "security/authentication.md": {
+      "sha256": "e3e27bdafac8e3a5571d7b0ee68c39fb7319bedc19b0b2eb62dc0ba729abadd1",
+      "bytes": 249820
+    },
+    "security/authorization.md": {
+      "sha256": "7cc4644692336318b65ae890a4a914b91396e8fae80cd91d9dd9493cc7aca124",
+      "bytes": 66327
+    },
+    "security/cors.md": {
+      "sha256": "42fc5465ee1dd78b4f7d097cc0c8f069a6b1adcead9b7d7c2664b1adab83a2c4",
+      "bytes": 3555
+    },
+    "security/csrf.md": {
+      "sha256": "698442d836600608358af6822a4f8fb727b0e7a06d618273b9a2431147cfce0e",
+      "bytes": 13983
+    },
+    "security/encryption-hashing.md": {
+      "sha256": "6d2615bebf5ec2cb0a87570f30fac5762c300dbcfa708d54648bf7e23659f454",
+      "bytes": 4939
+    },
+    "security/helmet.md": {
+      "sha256": "c700f175abac8411b78fb6991e824072ce5125b1c14eb656a9e190e961b74d72",
+      "bytes": 14311
+    },
+    "security/rate-limiting.md": {
+      "sha256": "765acddccc9d2d55370d5211dc65521b3d1cb976f89c9d201198551b17047d37",
+      "bytes": 16567
+    },
+    "support.md": {
+      "sha256": "a7a940ae5cd239676edbd5e12c9f742032e1c2465c183cff1f929fa5c18f3977",
+      "bytes": 1133
+    },
+    "tutorials/ai-chat-backend.md": {
+      "sha256": "36ce794584f247dfafc08902072eb5b0babbcc35b01edb21e86b56890350ec18",
+      "bytes": 66277
+    },
+    "tutorials/background-jobs.md": {
+      "sha256": "f8bebb26c5c92a9865ee6a824a24b22fb3d0ef0cfa2e140988977fd06c48fce6",
+      "bytes": 61925
+    },
+    "tutorials/booking-system.md": {
+      "sha256": "fdf8c825dbfd60b26fd99b47f9a8b3fe53075932d594331b86e4970101a3812e",
+      "bytes": 55730
+    },
+    "tutorials/ecommerce-backend.md": {
+      "sha256": "9cdbc703cc1a0fdba5e6a86344bcc351ce3bf1bb0fc312679f38d9d0f440c16f",
+      "bytes": 48585
+    },
+    "tutorials/file-uploads.md": {
+      "sha256": "72e7720a952cd13a008aa152b915933d09ce34eab267b46da6d4b718f41c0fa9",
+      "bytes": 55185
+    },
+    "tutorials/google-login.md": {
+      "sha256": "686318ce6eab76c292a6918b159cabb23c5fd78da7e889efc1306c200bf2fd3c",
+      "bytes": 49097
+    },
+    "tutorials/graphql-api.md": {
+      "sha256": "6e68f35b67f9c82d7c55c0afdc0c938c35df104d746264754773605e8f622394",
+      "bytes": 79181
+    },
+    "tutorials/mcp-server.md": {
+      "sha256": "4126fd07e83c108d7d5a9bf7dd4f0bd8f91d4c12b7cf103c46054af0cf971fda",
+      "bytes": 75146
+    },
+    "tutorials/microservices-rabbitmq.md": {
+      "sha256": "c3cbfc199cad2de50e7f98266fd7c42c908ac431dfd94180ec029dfa356a5bf5",
+      "bytes": 93330
+    },
+    "tutorials/mongodb-crud-api.md": {
+      "sha256": "0e27ee649f4d3dc213874f645eb2d7cdb1590e79a141427c5f9a37e483930e9e",
+      "bytes": 60477
+    },
+    "tutorials/multi-tenant-saas.md": {
+      "sha256": "f81cb0176d256d99e2b196ce16f26aa780763007288541925902722b6185b81b",
+      "bytes": 86559
+    },
+    "tutorials/overview.md": {
+      "sha256": "e7d3931df770f17481948262727769facb83a883f30f8ced24324ee9831c3d32",
+      "bytes": 6437
+    },
+    "tutorials/payments-webhooks.md": {
+      "sha256": "9cbb760052f59028503ee913fad5daf6b5455eb285f4840fe91c0181bc39af8c",
+      "bytes": 61995
+    },
+    "tutorials/project-management-api.md": {
+      "sha256": "950266c325d86e4ee6cfdcabd1831b3391daaff9b53192f3efc41f66ed3553b9",
+      "bytes": 81274
+    },
+    "tutorials/realtime-chat.md": {
+      "sha256": "55ecdda1b9cdf68925ef519a55aed8626d720ee40468d16c3fb3573c917ce3dd",
+      "bytes": 60952
+    },
+    "tutorials/rest-api-jwt-authentication.md": {
+      "sha256": "7adfa41835b6b51346aebfd3385f5ada5787df0cbd21ae579d783196b0879a52",
+      "bytes": 72023
+    },
+    "websockets/adapter.md": {
+      "sha256": "741ee79cf26f30ddeb53083e59845eaf76233dff3b56ad24533c47d7f168b1d9",
+      "bytes": 11013
+    },
+    "websockets/exception-filters.md": {
+      "sha256": "b39056a7c43189589e9d09a80dffdf6c216581e558346a0057c87b9aca5b1406",
+      "bytes": 3241
+    },
+    "websockets/gateways.md": {
+      "sha256": "6257a8a926923069f1e955e1a7a33f3526f2f9304d1af9ad17c0c8ec075ebe20",
+      "bytes": 12832
+    },
+    "websockets/guards.md": {
+      "sha256": "76270643205d91cbf9611f138c4e856d173d748e4ec325af3076a1e00ef9d4db",
+      "bytes": 1054
+    },
+    "websockets/interceptors.md": {
+      "sha256": "c72acb9e4bb8a23d9dfe5b3f83b76a08d20e50c774b7f910ad618c25535cc226",
+      "bytes": 846
+    },
+    "websockets/pipes.md": {
+      "sha256": "9e92587413d8b9ded33d43b282fa2a3ddd52b6c8c36aed953a40e6b10190f7cc",
+      "bytes": 2734
+    }
+  }
+}

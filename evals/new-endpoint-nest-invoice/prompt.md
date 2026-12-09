@@ -3,7 +3,7 @@ description: Adding an endpoint to a NestJS module must mirror the module's conv
 tags: [smoke, nestjs, new-endpoint]
 max_turns: 40
 timeout_seconds: 600
-# node-mentor depends on engineering-mentor; eval runs load nothing else, so load both.
+# Loads both plugins (combined operation); node-mentor also works alone.
 # Run scripts/prepare-evals.sh first to copy it into .eval-deps/.
 plugins: ["../..", "../../.eval-deps/engineering-mentor"]
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit]

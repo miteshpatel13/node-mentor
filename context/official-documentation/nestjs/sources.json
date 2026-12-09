@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/nestjs/docs.nestjs.com",
+  "license": "MIT",
+  "attribution": "NestJS documentation, Copyright (c) 2017-present Kamil Myśliwiec and contributors. Vendored unmodified.",
+  "versions": {
+    "v12": {
+      "nestMajor": 12,
+      "ref": "master",
+      "default": true,
+      "pinnedCommit": "520d3b03a51e1eb6b98784aa39dff95a5711a157",
+      "commitDate": "2026-12-09T08:17:56+01:00"
+    },
+    "v11": {
+      "nestMajor": 11,
+      "ref": "11.0.0",
+      "pinnedCommit": "7b1c9394992ad4d8e8d17b30604e02003ee8f98f",
+      "commitDate": "2025-01-17T14:46:20+01:00"
+    }
+  }
+}
