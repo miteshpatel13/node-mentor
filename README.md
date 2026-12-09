@@ -1,6 +1,8 @@
 # node-mentor
 
-Claude Code plugin for Node.js + TypeScript services built with **NestJS** or **Express**, tested with **Jest**, and managed with **npm**. It shortens the edit → check → fix loop and automates recurring chores. Engineering standards and reviews come from [`engineering-mentor`](https://github.com/miteshpatel13/engineering-mentor), which node-mentor depends on and installs automatically.
+Claude Code plugin for Node.js + TypeScript services built with **NestJS** or **Express**, tested with **Jest** (or Vitest), and managed with **npm**. It holds the **complete official NestJS documentation** (v12 and v11, pinned and searchable), NestJS skills for production backend work, and hooks that shorten the edit → check → fix loop.
+
+Node Mentor works on its own. When [`engineering-mentor`](https://github.com/miteshpatel13/engineering-mentor) is also installed, its engineering governance and review skills combine with Node Mentor's stack expertise. Engineering Mentor covers *how software should be engineered*; Node Mentor covers *how Node.js backends should be implemented*. See [docs/integration-with-engineering-mentor.md](docs/integration-with-engineering-mentor.md).
 
 ## What you get
 
@@ -15,7 +17,30 @@ Claude Code plugin for Node.js + TypeScript services built with **NestJS** or **
 
 The hooks use only tools already installed in your project's `node_modules/.bin`. They never run `npx` or download anything. If a tool or config is missing, that check is skipped.
 
-### Skills
+### Official NestJS documentation
+
+`context/official-documentation/nestjs/` holds every Markdown chapter of [nestjs/docs.nestjs.com](https://github.com/nestjs/docs.nestjs.com), unmodified and MIT-licensed with attribution, at pinned commits: **v12** (193 chapters, default) and **v11** (136 chapters). Each version has a SHA-256 manifest and a search index. Skills retrieve only the section they need:
+
+```bash
+node scripts/nestjs-docs-search.mjs "typeorm transaction" --project .     # version picked from @nestjs/core
+node scripts/nestjs-docs-search.mjs --read data/typeorm.md --section "TypeORM Transactions" --project .
+```
+
+Update with `node scripts/nestjs-docs-sync.mjs` (`--dry-run`, `--version v12 --ref master`, `--check`). See the [docs README](context/official-documentation/nestjs/README.md).
+
+### NestJS skills
+
+| Skill | Use it for |
+|---|---|
+| `/node-mentor:nestjs` | Entry point: detect the Nest major, retrieve the matching official chapter, route to the right skill |
+| `/node-mentor:nestjs-architecture` | Modules and boundaries, DI and scopes, dynamic modules, config, lifecycle, middleware/guards/pipes/interceptors/filters |
+| `/node-mentor:nestjs-security` | Validation, authentication, authorization and ownership (IDOR), throttling, CORS/Helmet/CSRF, uploads, webhooks, safe errors |
+| `/node-mentor:nestjs-data` | TypeORM + MySQL 8: entities, migrations, query optimization, indexes, transactions, locking, deadlocks, pooling |
+| `/node-mentor:nestjs-redis-queues` | ioredis and Redis Cluster, caching, BullMQ processors (idempotency, retries, DLQ), scheduling, locks, Redis memory |
+| `/node-mentor:nestjs-realtime-microservices` | Socket.IO gateways and scaling, microservice transports, message reliability |
+| `/node-mentor:nestjs-production` | Shutdown, health, logging, observability, memory/CPU, scaling, resilience, Docker, AWS/S3 |
+
+### Workflow skills
 
 | Skill | Use it for |
 |---|---|
@@ -31,7 +56,7 @@ The hooks use only tools already installed in your project's `node_modules/.bin`
 | Agent | Use it for |
 |---|---|
 | `node-mentor:test-writer` | Writes Jest tests following your conventions, covering failure and authorization paths; never edits production code |
-| `node-mentor:pr-gate` | Read-only pre-PR verdict: quality gate plus the relevant Engineering Mentor reviews, combined into Ready / Ready with notes / Blocked |
+| `node-mentor:pr-gate` | Read-only pre-PR verdict: quality gate plus the relevant reviews (Engineering Mentor's when installed, Node Mentor's checklists otherwise), combined into Ready / Ready with notes / Blocked |
 
 ## Install
 
@@ -40,7 +65,13 @@ The hooks use only tools already installed in your project's `node_modules/.bin`
 /plugin install node-mentor@mentors-marketplace
 ```
 
-This also installs `engineering-mentor` if you don't have it. The marketplace lists this plugin; its source is this repository.
+Node Mentor no longer installs `engineering-mentor` automatically (since 0.4.0). For engineering governance and reviews alongside the Node expertise, install it too:
+
+```text
+/plugin install engineering-mentor@mentors-marketplace
+```
+
+Either plugin works without the other.
 
 Machines whose GitHub SSH key isn't set up for `git@github.com` should set `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` so installs and updates clone over HTTPS. Develop locally with both plugins:
 
@@ -74,11 +105,15 @@ Claude Code users receive a new release only when `version` in `.claude-plugin/p
 ## Development
 
 ```bash
-node --test tests/hooks.test.mjs     # 44 deterministic hook tests (stub toolchain, no installs)
+node --test tests/*.test.mjs         # hooks, docs integrity, sync, search, skills, plugin and standalone/combined checks
+NESTJS_DOCS_ONLINE=1 node --test tests/docs.test.mjs   # also compare snapshots with upstream at the pinned commits
+node scripts/nestjs-docs-sync.mjs --check               # offline integrity check of the vendored docs
 claude plugin validate . --strict
 ```
 
-Behavioral evals (`evals/`) need engineering-mentor loaded beside node-mentor, and eval runs load only plugins inside the plugin under test. Copy it in first (git-ignored), then run:
+The combined-operation tests run when `../engineering-mentor` (or `ENGINEERING_MENTOR_DIR`) exists, and are skipped otherwise. New skills follow [docs/skill-standard.md](docs/skill-standard.md). Architecture decisions are recorded in [docs/decisions/](docs/decisions/).
+
+Behavioral evals (`evals/`) cover the representative tasks: production-ready module, DI debugging, TypeORM query optimization, Redis caching, BullMQ processor, API security review, memory leak, scalable architecture, and version-aware docs lookup. Cases whose `plugins:` lists only `../..` prove standalone operation; the others load engineering-mentor too (combined operation). Eval runs load only plugins inside the plugin under test, so copy engineering-mentor in first (git-ignored), then run:
 
 ```bash
 ./scripts/prepare-evals.sh                  # copies ../engineering-mentor, or set ENGINEERING_MENTOR_DIR

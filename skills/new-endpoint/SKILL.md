@@ -21,6 +21,8 @@ Detect the framework from `package.json`: `@nestjs/core` → NestJS (even though
 
 Mirror what you find. Introduce a new library or pattern only if the user agrees.
 
+For NestJS APIs you're not certain of, read the official chapter for the project's Nest major instead of relying on memory: the `nestjs` skill finds it (Nest 11 and 12 differ in validation pipes, ESM imports and the default test runner).
+
 ## 3. Implement
 
 - **Validate at the boundary.** Every body, query, and path field is validated and typed; unknown fields are rejected or stripped per the project's settings. Parse numbers and dates explicitly.
@@ -29,7 +31,9 @@ Mirror what you find. Introduce a new library or pattern only if the user agrees
 - **Errors:** use the project's error types and status codes (400 validation, 401/403 auth, 404 missing, 409 conflict); never leak stack traces or SQL errors to the client.
 - **Data:** wrap multi-write operations in a transaction; select only needed columns; paginate list endpoints; add or verify indexes for new query patterns.
 - **NestJS wiring:** register the controller/provider in its module, and import that module where needed. Check for circular module imports before reaching for `forwardRef`.
-- **Docs:** update OpenAPI decorators or spec if the project has them (`/engineering-mentor:swagger-openapi`).
+- **Docs:** update OpenAPI decorators or spec if the project has them (`/engineering-mentor:swagger-openapi` if `engineering-mentor` is installed; otherwise the official `openapi/` chapters via the `nestjs` skill).
+
+Deeper NestJS guidance for this step: `nestjs-security` (validation, authentication, ownership checks, error responses), `nestjs-data` (transactions, query shape, indexes), `nestjs-architecture` (module wiring).
 
 ## 4. Test
 
@@ -42,7 +46,7 @@ Run the related tests: `./node_modules/.bin/jest <spec files>`.
 
 ## 5. Review
 
-Run `/engineering-mentor:api-review` on the new endpoint, and `/engineering-mentor:security-review` if it handles auth, money, personal data, or file uploads. Fix blocking findings before calling it done.
+If `engineering-mentor` is installed, run `/engineering-mentor:api-review` on the new endpoint, and `/engineering-mentor:security-review` if it handles auth, money, personal data, or file uploads. Otherwise review it yourself against `nestjs-security` (validation, authentication, per-resource authorization, error leakage, rate limits) and, for data changes, `nestjs-data`, and label findings CRITICAL, HIGH, MEDIUM, LOW or INFO. Fix blocking findings (CRITICAL, HIGH) before calling it done.
 
 ## Output
 

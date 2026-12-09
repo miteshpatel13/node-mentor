@@ -319,6 +319,8 @@ Correct handling: decline the ADHD question entirely (Constraints — no medical
 - `/node-mentor:quality-gate`, `engineering-mentor:code-review` — check a candidate's take-home, the work sample the Constraints require alongside any selection decision.
 - `/node-mentor:debug-node` — the technical reference for the event-loop, unhandled-rejection and flaky-test scenarios' strong answers.
 
+The `engineering-mentor` skills above are used only if `engineering-mentor` is installed. Without it, technical review of a plan or take-home falls back to `/node-mentor:quality-gate`, the `node-mentor:pr-gate` agent, and the checklists in the node-mentor NestJS skills; the general (non-engineering) edition is unavailable.
+
 ## References
 
 - Cowan, N. (2001). The magical number 4 in short-term memory. Behavioral and Brain Sciences, 24(1).

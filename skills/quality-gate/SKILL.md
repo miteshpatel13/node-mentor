@@ -38,7 +38,7 @@ E2E        not run (needs database — run `npm run test:e2e` when available)
 Audit      PASS  0 high/critical
 ```
 
-Then list the first actionable errors per failing check (file:line, rule or test name), and whether a failure is in files changed on this branch (`git diff --name-only $(git merge-base HEAD origin/main)`) or pre-existing. Recommend the next step: fix the failures, or — if everything passes — `/engineering-mentor:code-review` on the branch diff.
+Then list the first actionable errors per failing check (file:line, rule or test name), and whether a failure is in files changed on this branch (`git diff --name-only $(git merge-base HEAD origin/main)`) or pre-existing. Recommend the next step: fix the failures, or — if everything passes — `/engineering-mentor:code-review` on the branch diff if `engineering-mentor` is installed (otherwise the `node-mentor:pr-gate` agent, which falls back to node-mentor's own review checklists).
 
 ## Rules
 

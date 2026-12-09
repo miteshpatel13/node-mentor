@@ -3,3 +3,7 @@
 # claude plugin eval output
 evals/results/
 .DS_Store
+
+# NestJS docs sync scratch (scripts/nestjs-docs-sync.mjs)
+context/official-documentation/nestjs/.staging-*/
+context/official-documentation/nestjs/.backup-*/
